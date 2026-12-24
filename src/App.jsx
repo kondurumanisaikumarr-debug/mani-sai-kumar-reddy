@@ -40,9 +40,9 @@ const projects = [
     category: 'VOICE ASSISTANT',
     description:
       'A personal voice-assistant project experimenting with wake-word detection, speech recognition and spoken responses.',
-    tags: ['Python', 'Speech Recognition', 'Automation'],
+    tags: ['Python', 'OpenWakeWord', 'Faster-Whisper', 'pyttsx3'],
     result: 'Voice interaction prototype',
-    link: '',
+    link: 'https://github.com/kondurumanisaikumarr-debug/jarvis-ai',
   },
   {
     number: '04',
