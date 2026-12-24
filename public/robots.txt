@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mani-sai-kumar-reddy.vercel.app/sitemap.xml
